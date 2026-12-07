@@ -15668,7 +15668,7 @@ Description
    minimalBetti X
    betti(T=tateResolutionOfSurface X)
  Text
-  These surface were overlooked by Okonek and Ionescu respectively in their classification of low
+  These surfaces were overlooked by Okonek and Ionescu respectively in their classification of low
   degree smooth projective surfaces.
 References
    Abo, H., Decker, W., Sasakura, N.,  An elliptic conic bundle arising from a stable rank-3 vector bundle,  Math. Z., 229, (1998), 725-741
